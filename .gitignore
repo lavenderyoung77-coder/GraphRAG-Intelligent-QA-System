@@ -1,0 +1,37 @@
+# Python
+
+**pycache**/
+*.pyc
+
+# IDE
+
+.vscode/
+.idea/
+
+# Gradio
+
+.gradio/
+
+# Database
+
+kuzu_db/
+*.wal
+
+# Vector DB
+
+vector_db.index
+vector_texts.pkl
+
+# Logs
+
+*.log
+
+# OS
+
+.DS_Store
+
+# Environment
+
+.env
+
+desktop.ini
