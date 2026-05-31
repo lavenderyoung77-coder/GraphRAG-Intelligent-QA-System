@@ -18,19 +18,7 @@
 
 ## 系统架构
 
-用户问题
-↓
-实体识别
-↓
-知识图谱检索（Kùzu）
-↓
-向量检索（FAISS）
-↓
-知识融合
-↓
-LLM生成答案
-↓
-返回结果
+![alt text](Architecture.png)
 
 ---
 
@@ -271,7 +259,7 @@ main_GraphRagRetriever终端运行截图：
 
 ## 作者
 
-yangqingxia
+Yang Qingxia
 
 邮箱：yangqingxia2003@163.com
 
